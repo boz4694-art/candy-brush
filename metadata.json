@@ -1,0 +1,6 @@
+{
+  "name": "Candy Brush",
+  "description": "Göz yormayan artisan şekerler, fırça güçlendiricileri, 5000 bölüm ve yılbaşı özel temasıyla ücretsiz Match-3 bulmaca oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

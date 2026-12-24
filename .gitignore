@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+dev-dist/
+coverage/
+.aistudio/
+.DS_Store
+*.log
+*.keystore
+*.jks
+*.aab
+*.apk
+.env*
+!.env.example

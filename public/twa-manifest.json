@@ -1,0 +1,51 @@
+{
+  "packageId": "com.candybrush.game",
+  "host": "candybrush.app",
+  "name": "Candy Brush",
+  "launcherName": "Candy Brush",
+  "display": "standalone",
+  "themeColor": "#e6f1fa",
+  "navigationColor": "#f4f9fe",
+  "navigationColorDark": "#f4f9fe",
+  "navigationDividerColor": "#d7e8f7",
+  "navigationDividerColorDark": "#d7e8f7",
+  "backgroundColor": "#f4f9fe",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://candybrush.app/pwa-512x512.png",
+  "maskableIconUrl": "https://candybrush.app/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "candybrush"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "Devam Et",
+      "short_name": "Oyna",
+      "url": "/?play=1",
+      "chosenIconUrl": "https://candybrush.app/pwa-192x192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "fallbackType": "customtabs",
+  "features": {
+    "playBilling": {
+      "enabled": true
+    },
+    "locationDelegation": {
+      "enabled": false
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "minSdkVersion": 21,
+  "orientation": "portrait",
+  "fingerprints": []
+}
